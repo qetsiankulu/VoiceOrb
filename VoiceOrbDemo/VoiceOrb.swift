@@ -16,12 +16,7 @@ enum OrbState {
 
 
 struct VoiceOrb: View {
-    @State private var orbState: OrbState
-    @State private var isDarkMode: Bool = false
-    
-    init(orbState: OrbState = .idle) {
-        _orbState = State(initialValue: orbState)
-    }
+    var orbState: OrbState  // Changed from @State to regular property
     
     var body: some View {
         OrbView(configuration: configuration(for: orbState))

@@ -11,7 +11,7 @@ import SwiftUI
 struct VoiceOrbApp: App {
     var body: some Scene {
         WindowGroup {
-            VoiceOrb()
+            VoiceOrbDemo()
         }
     }
 }
