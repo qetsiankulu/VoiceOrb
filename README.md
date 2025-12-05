@@ -77,5 +77,3 @@ struct ContentView: View {
 
 Orb rendering powered by the Swift package by metasidd
 GitHub repo: https://github.com/metasidd/Orb
-
-VoiceOrb custom integration and AI behavior design by Qetsia.
