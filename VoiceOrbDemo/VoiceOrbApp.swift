@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct VoiceOrbDemoApp: App {
+struct VoiceOrbApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            VoiceOrb()
         }
     }
 }

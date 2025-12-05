@@ -1,0 +1,15 @@
+{
+  "originHash" : "37e26430f4aeba3bbc011bdcdcb0f9e29e5173e3fba4e91aefbabe81a89905f7",
+  "pins" : [
+    {
+      "identity" : "orb",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/metasidd/Orb.git",
+      "state" : {
+        "revision" : "8c5dda85e55638893f37657b56558968c3e11409",
+        "version" : "0.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}
